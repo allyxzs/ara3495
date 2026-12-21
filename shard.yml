@@ -1,0 +1,10 @@
+name: ara3495
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Harvest & Storage Bed Planner — plans how many harvest crates fit a bed from length, width, spacing and a reserve margin (ARA 3495, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3495:
+    main: src/main.cr
